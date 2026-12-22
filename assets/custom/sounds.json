@@ -1,0 +1,8 @@
+{
+  "music_disc.secunda": {
+    "sounds": [{ "name": "custom:records/secunda", "stream": true, "attenuation_distance": 64 }]
+  },
+  "music_disc.praise_you": {
+    "sounds": [{ "name": "custom:records/praise_you", "stream": true, "attenuation_distance": 64 }]
+  }
+}
