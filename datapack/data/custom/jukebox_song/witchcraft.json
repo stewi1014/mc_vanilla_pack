@@ -1,0 +1,10 @@
+{
+  "comparator_output": 8,
+  "description": {
+    "text": "Pendulum - Witchcraft"
+  },
+  "length_in_seconds": 252.8,
+  "sound_event": {
+    "sound_id": "custom:music_disc.witchcraft"
+  }
+}

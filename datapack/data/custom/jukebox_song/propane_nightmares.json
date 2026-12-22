@@ -1,0 +1,10 @@
+{
+  "comparator_output": 6,
+  "description": {
+    "text": "Pendulum - Propane Nightmares"
+  },
+  "length_in_seconds": 313.3,
+  "sound_event": {
+    "sound_id": "custom:music_disc.propane_nightmares"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "comparator_output": 9,
+  "description": {
+    "text": "Knife Party - Parliament Funk"
+  },
+  "length_in_seconds": 260.9,
+  "sound_event": {
+    "sound_id": "custom:music_disc.parliament_funk"
+  }
+}

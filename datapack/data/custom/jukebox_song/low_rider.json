@@ -1,0 +1,10 @@
+{
+  "comparator_output": 3,
+  "description": {
+    "text": "War - Low Rider"
+  },
+  "length_in_seconds": 190.8,
+  "sound_event": {
+    "sound_id": "custom:music_disc.low_rider"
+  }
+}

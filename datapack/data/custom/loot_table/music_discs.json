@@ -10,26 +10,172 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:music_disc_far",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:jukebox_playable": "custom:secunda"
-              }
-            }
-          ]
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:secunda"
+            },
+            "type": "minecraft:set_components"
+          }
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:music_disc_chirp",
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:jukebox_playable": "custom:praise_you"
-              }
-            }
-          ]
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:praise_you"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_mall",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:low_rider"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_blocks",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:thunderstruck"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_stal",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:crush"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_ward",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:propane_nightmares"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_strad",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:watercolour"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_mellohi",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:witchcraft"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_pigstep",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:parliament_funk"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_cat",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:rygg_mot_rygg"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_wait",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:electric_feel"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_13",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:down_under"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_otherside",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:jag_vill_ha_en_egen_mane"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_relic",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:city_cook"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_creator",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:i_remember_u"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_precipice",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:mr_blue_sky"
+            },
+            "type": "minecraft:set_components"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_tears",
+          "modifier": {
+            "components": {
+              "minecraft:jukebox_playable": "custom:esperanza"
+            },
+            "type": "minecraft:set_components"
+          }
         }
       ]
     }
