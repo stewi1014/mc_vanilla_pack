@@ -176,6 +176,116 @@
             },
             "type": "minecraft:set_components"
           }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_bounce",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:jukebox_playable": "custom:tundra"
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_lava_chicken",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:jukebox_playable": "custom:waltz_of_chihiro"
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_creator_music_box",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:jukebox_playable": "custom:river_flows_in_you"
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_5",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:jukebox_playable": "custom:an_afterthought"
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_11",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:jukebox_playable": "custom:everything_in_its_right_place"
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_far",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:jukebox_playable": "custom:dont_be_a_stranger"
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_chirp",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:jukebox_playable": "custom:bangarang"
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_mall",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:jukebox_playable": "custom:feeding_the_family"
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_blocks",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:jukebox_playable": "custom:in_the_summertime"
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_stal",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:jukebox_playable": "custom:madelgardes_flight"
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_ward",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:jukebox_playable": "custom:brown_eyed_girl"
+            }
+          }
         }
       ]
     }

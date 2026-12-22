@@ -151,5 +151,104 @@
         "attenuation_distance": 64
       }
     ]
+  },
+  "music_disc.tundra": {
+    "sounds": [
+      {
+        "name": "custom:records/tundra",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.waltz_of_chihiro": {
+    "sounds": [
+      {
+        "name": "custom:records/waltz_of_chihiro",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.river_flows_in_you": {
+    "sounds": [
+      {
+        "name": "custom:records/river_flows_in_you",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.an_afterthought": {
+    "sounds": [
+      {
+        "name": "custom:records/an_afterthought",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.everything_in_its_right_place": {
+    "sounds": [
+      {
+        "name": "custom:records/everything_in_its_right_place",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.dont_be_a_stranger": {
+    "sounds": [
+      {
+        "name": "custom:records/dont_be_a_stranger",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.bangarang": {
+    "sounds": [
+      {
+        "name": "custom:records/bangarang",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.feeding_the_family": {
+    "sounds": [
+      {
+        "name": "custom:records/feeding_the_family",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.in_the_summertime": {
+    "sounds": [
+      {
+        "name": "custom:records/in_the_summertime",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.madelgardes_flight": {
+    "sounds": [
+      {
+        "name": "custom:records/madelgardes_flight",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.brown_eyed_girl": {
+    "sounds": [
+      {
+        "name": "custom:records/brown_eyed_girl",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
   }
 }

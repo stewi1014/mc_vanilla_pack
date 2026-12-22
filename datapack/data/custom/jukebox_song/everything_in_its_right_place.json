@@ -1,0 +1,10 @@
+{
+  "comparator_output": 7,
+  "description": {
+    "text": "Radiohead - Everything In Its Right Place"
+  },
+  "length_in_seconds": 251.4,
+  "sound_event": {
+    "sound_id": "custom:music_disc.everything_in_its_right_place"
+  }
+}

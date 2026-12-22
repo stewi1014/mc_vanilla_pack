@@ -1,0 +1,10 @@
+{
+  "comparator_output": 10,
+  "description": {
+    "text": "Spacey Jane - Feeding the Family"
+  },
+  "length_in_seconds": 284.7,
+  "sound_event": {
+    "sound_id": "custom:music_disc.feeding_the_family"
+  }
+}

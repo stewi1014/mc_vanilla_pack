@@ -1,0 +1,10 @@
+{
+  "comparator_output": 5,
+  "description": {
+    "text": "Yiruma - River Flows In You"
+  },
+  "length_in_seconds": 187.1,
+  "sound_event": {
+    "sound_id": "custom:music_disc.river_flows_in_you"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "comparator_output": 4,
+  "description": {
+    "text": "Kyle Landry - Waltz of Chihiro"
+  },
+  "length_in_seconds": 110.0,
+  "sound_event": {
+    "sound_id": "custom:music_disc.waltz_of_chihiro"
+  }
+}

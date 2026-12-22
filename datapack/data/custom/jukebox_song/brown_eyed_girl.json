@@ -1,0 +1,10 @@
+{
+  "comparator_output": 13,
+  "description": {
+    "text": "Van Morrison - Brown Eyed Girl"
+  },
+  "length_in_seconds": 186.6,
+  "sound_event": {
+    "sound_id": "custom:music_disc.brown_eyed_girl"
+  }
+}
