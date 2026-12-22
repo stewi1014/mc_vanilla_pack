@@ -1,0 +1,10 @@
+{
+  "comparator_output": 4,
+  "description": {
+    "text": "AC/DC - Thunderstruck"
+  },
+  "length_in_seconds": 292.9,
+  "sound_event": {
+    "sound_id": "custom:music_disc.thunderstruck"
+  }
+}

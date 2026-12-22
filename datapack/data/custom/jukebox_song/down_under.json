@@ -1,0 +1,10 @@
+{
+  "comparator_output": 12,
+  "description": {
+    "text": "Men At Work - Down Under"
+  },
+  "length_in_seconds": 222.3,
+  "sound_event": {
+    "sound_id": "custom:music_disc.down_under"
+  }
+}

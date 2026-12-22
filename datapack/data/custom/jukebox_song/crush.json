@@ -1,0 +1,10 @@
+{
+  "comparator_output": 5,
+  "description": {
+    "text": "Pendulum - Crush"
+  },
+  "length_in_seconds": 253.7,
+  "sound_event": {
+    "sound_id": "custom:music_disc.crush"
+  }
+}

@@ -1,6 +1,10 @@
 {
-  "comparator_output": 6,
-  "description": { "text": "Jeremy Soule - Secunda" },
-  "length_in_seconds": 124.0,
-  "sound_event": { "sound_id": "custom:music_disc.secunda" }
+  "comparator_output": 1,
+  "description": {
+    "text": "Jeremy Soule - Secunda"
+  },
+  "length_in_seconds": 123.2,
+  "sound_event": {
+    "sound_id": "custom:music_disc.secunda"
+  }
 }

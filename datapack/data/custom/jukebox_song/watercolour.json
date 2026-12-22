@@ -1,0 +1,10 @@
+{
+  "comparator_output": 7,
+  "description": {
+    "text": "Pendulum - Watercolour"
+  },
+  "length_in_seconds": 304.1,
+  "sound_event": {
+    "sound_id": "custom:music_disc.watercolour"
+  }
+}

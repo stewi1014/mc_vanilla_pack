@@ -1,8 +1,155 @@
 {
   "music_disc.secunda": {
-    "sounds": [{ "name": "custom:records/secunda", "stream": true, "attenuation_distance": 64 }]
+    "sounds": [
+      {
+        "name": "custom:records/secunda",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
   },
   "music_disc.praise_you": {
-    "sounds": [{ "name": "custom:records/praise_you", "stream": true, "attenuation_distance": 64 }]
+    "sounds": [
+      {
+        "name": "custom:records/praise_you",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.low_rider": {
+    "sounds": [
+      {
+        "name": "custom:records/low_rider",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.thunderstruck": {
+    "sounds": [
+      {
+        "name": "custom:records/thunderstruck",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.crush": {
+    "sounds": [
+      {
+        "name": "custom:records/crush",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.propane_nightmares": {
+    "sounds": [
+      {
+        "name": "custom:records/propane_nightmares",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.watercolour": {
+    "sounds": [
+      {
+        "name": "custom:records/watercolour",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.witchcraft": {
+    "sounds": [
+      {
+        "name": "custom:records/witchcraft",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.parliament_funk": {
+    "sounds": [
+      {
+        "name": "custom:records/parliament_funk",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.rygg_mot_rygg": {
+    "sounds": [
+      {
+        "name": "custom:records/rygg_mot_rygg",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.electric_feel": {
+    "sounds": [
+      {
+        "name": "custom:records/electric_feel",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.down_under": {
+    "sounds": [
+      {
+        "name": "custom:records/down_under",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.jag_vill_ha_en_egen_mane": {
+    "sounds": [
+      {
+        "name": "custom:records/jag_vill_ha_en_egen_mane",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.city_cook": {
+    "sounds": [
+      {
+        "name": "custom:records/city_cook",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.i_remember_u": {
+    "sounds": [
+      {
+        "name": "custom:records/i_remember_u",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.mr_blue_sky": {
+    "sounds": [
+      {
+        "name": "custom:records/mr_blue_sky",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_disc.esperanza": {
+    "sounds": [
+      {
+        "name": "custom:records/esperanza",
+        "stream": true,
+        "attenuation_distance": 64
+      }
+    ]
   }
 }
