@@ -99,16 +99,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:music_disc_cat",
-          "modifier": {
-            "components": {
-              "minecraft:jukebox_playable": "custom:rygg_mot_rygg"
-            },
-            "type": "minecraft:set_components"
-          }
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:music_disc_wait",
           "modifier": {
             "components": {
@@ -224,26 +214,6 @@
             "type": "minecraft:set_components",
             "components": {
               "minecraft:jukebox_playable": "custom:everything_in_its_right_place"
-            }
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:music_disc_far",
-          "modifier": {
-            "type": "minecraft:set_components",
-            "components": {
-              "minecraft:jukebox_playable": "custom:dont_be_a_stranger"
-            }
-          }
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:music_disc_chirp",
-          "modifier": {
-            "type": "minecraft:set_components",
-            "components": {
-              "minecraft:jukebox_playable": "custom:bangarang"
             }
           }
         },

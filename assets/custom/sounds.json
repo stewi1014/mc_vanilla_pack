@@ -80,15 +80,6 @@
       }
     ]
   },
-  "music_disc.rygg_mot_rygg": {
-    "sounds": [
-      {
-        "name": "custom:records/rygg_mot_rygg",
-        "stream": true,
-        "attenuation_distance": 64
-      }
-    ]
-  },
   "music_disc.electric_feel": {
     "sounds": [
       {
@@ -192,24 +183,6 @@
     "sounds": [
       {
         "name": "custom:records/everything_in_its_right_place",
-        "stream": true,
-        "attenuation_distance": 64
-      }
-    ]
-  },
-  "music_disc.dont_be_a_stranger": {
-    "sounds": [
-      {
-        "name": "custom:records/dont_be_a_stranger",
-        "stream": true,
-        "attenuation_distance": 64
-      }
-    ]
-  },
-  "music_disc.bangarang": {
-    "sounds": [
-      {
-        "name": "custom:records/bangarang",
         "stream": true,
         "attenuation_distance": 64
       }
