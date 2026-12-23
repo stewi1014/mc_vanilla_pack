@@ -1,0 +1,10 @@
+{
+  "entity.zombie.ambient": {
+    "replace": true,
+    "subtitle": "subtitles.entity.zombie.ambient",
+    "sounds": [
+      "custom:mob/zombie/auggh1",
+      "custom:mob/zombie/auggh2"
+    ]
+  }
+}
